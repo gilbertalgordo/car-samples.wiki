@@ -10,4 +10,4 @@ Welcome to the car-samples wiki!
 
 [![CodeQL](https://github.com/gilbertalgordo/car-samples/actions/workflows/github-code-scanning/codeql/badge.svg)](https://github.com/gilbertalgordo/car-samples/actions/workflows/github-code-scanning/codeql)
 
-
+[![Build and Deploy to GKE](https://github.com/gilbertalgordo/car-samples/actions/workflows/google.yml/badge.svg)](https://github.com/gilbertalgordo/car-samples/actions/workflows/google.yml)
