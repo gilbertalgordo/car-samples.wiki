@@ -6,3 +6,6 @@ Welcome to the car-samples wiki!
 
 [![CodeQL](https://github.com/gilbertalgordo/car-samples/actions/workflows/codeql.yml/badge.svg)](https://github.com/gilbertalgordo/car-samples/actions/workflows/codeql.yml)
 
+[![Microsoft Defender For Devops](https://github.com/gilbertalgordo/car-samples/actions/workflows/defender-for-devops.yml/badge.svg)](https://github.com/gilbertalgordo/car-samples/actions/workflows/defender-for-devops.yml)
+
+
